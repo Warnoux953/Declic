@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#f6f5fd">
+<title>Déclic · Accès privé</title>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Déclic">
+<link rel="manifest" href="./app.webmanifest">
+<link rel="apple-touch-icon" href="./declic-180.png">
+<link rel="icon" type="image/png" href="./declic-192.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:clamp(16px,5vh,48px) 16px;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#211d3c;background:radial-gradient(ellipse at 48% 10%,#eeebff,transparent 65%),#f7f7fd}
+main{width:min(100%,442px);background:#fff;border-radius:28px;box-shadow:0 12px 52px #3825880b,0 1px 5px #35227f0a;border:1px solid #e6e3f3;overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;gap:12px}
+.brand{font-size:1.55rem;font-weight:780;letter-spacing:-.05em;display:flex;align-items:center;gap:6px}
+.brand svg{width:34px;height:34px}
+.tag{color:#593ac6;background:#f1eeff;font-size:.81rem;font-weight:650;display:inline-flex;align-items:center;gap:6px;border-radius:25px;padding:6px 12px}
+.banner{line-height:0;background:#e8e4ff;overflow:hidden}
+.banner svg{width:100%;height:auto}
+section{padding:clamp(20px,5vw,32px)}
+h1{font-size:clamp(1.58rem,6vw,1.96rem);letter-spacing:-.042em;line-height:1.12;margin:0 0 10px}
+p{margin:0 0 22px;color:#625f78}
+label{display:block;font-weight:650;font-size:.96rem;margin:0 0 8px}
+input,button{font:inherit;min-height:50px;border-radius:13px;width:100%;padding:12px 15px}
+input{color:inherit;min-width:0;background:#fbfbff;border:1px solid #c8c5da;font-size:16px;letter-spacing:.04em}
+input::placeholder{letter-spacing:normal;color:#726d88}
+button{color:white;background:#6143d7;border:0;font-weight:650;margin-top:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px}
+button:active{background:#4b31b8}
+button:disabled{opacity:.63;cursor:progress}
+:focus-visible{outline:3px solid #9a87fa;outline-offset:3px}
+#alerte{margin:12px 0 0;color:#a52e22;font-size:.95rem}
+#alerte:empty{display:none}
+small{display:block;margin-top:17px;font-size:.86rem;color:#615d78}
+@media(max-height:700px){.banner svg{margin:-3% 0 -7%}section{padding-block:20px}header{padding-block:12px}}
+@media(max-height:520px){.banner{display:none}}
+@media(prefers-color-scheme:dark){body{background:#191829;color:#f8f6ff}main{background:#26233c;border-color:#393557}.tag{color:#d8d1ff;background:#352c63}.banner{background:#e8e4ff}p,small{color:#c5c0db}input{background:#191829;border-color:#5f577e}input::placeholder{color:#b3adc8}#alerte{color:#ffbfae}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><svg aria-hidden="true" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg"><g fill="#6745e9"><path d="M3 13Q3 10 7 11Q16 12 20 17V37Q15 33 4 32Q2 32 2 29Z"/><path d="M23 17Q28 12 37 11Q40 10 40 14V30Q40 32 38 32Q29 33 23 37Z"/></g><path fill="#f3a222" d="M22 0Q23 7 30 8Q24 9 22 15Q20 9 14 8Q20 7 22 0"/></svg>
+Déclic</div><span class="tag"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0110 0v3M12 14v4"/></svg>Accès privé</span></header>
+<div class="banner" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" fill="none">
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ada4ee" opacity=".37"/></pattern>
+ <linearGradient id="msk"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff"/></linearGradient>
+ <mask id="f"><rect width="640" height="290" fill="url(#msk)"/></mask>
+ <path id="sp" d="M0 -14Q1 -2 12 0Q1 2 0 14Q-1 2 -12 0Q-1 -2 0 -14"/>
+ <path id="star" d="M0 -22Q3 -23 8 -9L21 -6Q24 -5 13 7L14 20Q13 23 0 15L-12 21Q-16 21 -13 7L-22 -4Q-24 -8 -8 -9Q-4 -21 0 -22Z"/>
+</defs>
+<g mask="url(#f)"><rect width="640" height="290" fill="url(#grid)"/>
+<path d="M-15 295Q24 253 79 269Q122 214 183 247C207 208 286 214 314 255L349 294" fill="#e1dcff"/>
+<path d="M365 298C387 237 444 209 501 227C513 196 555 183 581 201Q593 156 649 166V300" fill="#d2c8fc"/>
+<path d="M75 310Q112 252 185 275C216 241 274 241 299 278L432 306Z" fill="#fff" opacity=".79"/>
+<path d="M376 300C397 265 447 243 494 258C517 225 555 211 596 229C603 204 625 189 663 194V305" fill="#faf8ff"/>
+<path d="M573 290Q603 250 660 255V310" fill="#e0d9fc"/></g>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M11 186C86 156 176 222 120 222C78 221 123 161 187 119" stroke="#9e8def" stroke-width="2.1" stroke-dasharray="6 7"/>
+<g transform="translate(176 92) rotate(-17)" stroke="#41357e" stroke-width="2.6"><path d="M-30 -17L41 -10L-6 28L-8 3Z" fill="#fff"/><path d="M-8 3L41 -10L-18 17Z" fill="#bba8ff"/><path d="M-8 3L-18 17L-18 -4L41 -10Z" fill="#e5ddff"/></g>
+<g transform="translate(524 85) rotate(13)" stroke="#594895" stroke-width="2.6"><path d="M-44 32H45M-31 -37V43" stroke="#9a87dc" stroke-width="2"/><path d="M-39 17Q-14 -14 -3 -3T35 -36" stroke="#7d64d5" stroke-width="3"/><circle cx="-10" cy="-5" r="5" fill="#ffb63e"/><circle cx="27" cy="-14" r="5" fill="#ffb63e"/></g>
+<g fill="#8163e9"><use href="#sp" x="262" y="46"/><use href="#sp" x="562" y="186"/><use href="#sp" x="211" y="239"/><use href="#sp" transform="translate(477,120)scale(.62)"/></g>
+<g fill="#fff"><use href="#sp" x="474" y="38"/><use href="#sp" transform="translate(124 64)scale(.74)"/><use href="#sp" x="284" y="236"/><use href="#sp" x="577" y="125"/></g>
+<g fill="#ffc549" stroke="#593969" stroke-width="2.4"><use href="#star" transform="translate(215 164) rotate(-15) scale(.71)"/><use href="#star" transform="translate(502 182) rotate(12) scale(.88)"/></g>
+<g fill="#9b84e8"><circle cx="240" cy="106" r="3"/><circle cx="154" cy="167" r="3"/><circle cx="559" cy="38" r="3"/><circle cx="539" cy="144" r="3"/></g>
+<!-- La mascotte de Déclic -->
+<g transform="translate(355 157) rotate(-6)" stroke="#272043" stroke-width="4">
+<path d="M-66 141Q-76 56 -39 31H35Q69 52 73 143" fill="#7355dc"/>
+<path d="M-53 39Q-56 68 -14 77L-8 141H22V67Q58 67 57 39" fill="#b4a1f7"/>
+<path d="M-63 -32C-78 -57 -104 -105 -85 -120C-68 -134 -39 -109 -18 -67C-12 -62 6 -64 16 -62C29 -105 45 -143 67 -133C87 -124 77 -77 62 -45" fill="white"/>
+<path d="M-57 -57C-77 -83 -85 -105 -76 -106Q-63 -108 -37 -60M31 -62Q52 -125 62 -116Q74 -110 51 -54" stroke="none" fill="#ffbdb8"/>
+<path d="M-43 -53Q-27 -80 1 -76Q66 -77 87 -19" fill="none" stroke="#272043" stroke-width="17"/><path d="M-43 -53Q-27 -80 1 -76Q66 -77 87 -19" fill="none" stroke="#785cdb" stroke-width="10"/>
+<path d="M-83 -24C-63 -73 30 -83 65 -36C112 27 61 60 -3 60C-76 60 -121 39 -83 -24Z" fill="#fff"/>
+<path d="M-78 35Q-20 65 34 40Q65 26 70 0Q86 62 -4 57Q-57 56 -78 35" fill="#edeafd" stroke="none"/>
+<g fill="#ffb6ab" stroke="none"><ellipse cx="-63" cy="17" rx="14" ry="8"/><ellipse cx="22" cy="17" rx="14" ry="8"/></g>
+<g fill="#292140" stroke="none"><ellipse cx="-54" cy="0" rx="5.6" ry="9.3"/><ellipse cx="10" cy="0" rx="5.6" ry="9.3"/><path d="M-29 9Q-30 6 -23 6T-17 9Q-22 18 -29 9"/></g><path d="M-36 17Q-30 25 -23 14Q-16 25 -10 17" stroke-width="3.3"/>
+<path d="M49 -29Q59 -54 82 -37Q95 -25 93 4Q93 30 71 32Q53 36 49 15Z" fill="#5745bf"/>
+<rect x="61" y="-30" width="37" height="56" rx="17" fill="#9475fc"/><path d="M70 -20Q81 -30 87 -18" stroke="#d3cbff" stroke-width="3"/>
+<path d="M-44 141Q-59 81 -13 66L19 67Q56 74 75 140" fill="#8b6af1"/>
+<path d="M-120 60L-106 133L-32 160L87 140L104 55L-21 75Z" fill="#d87035"/>
+<path d="M-121 55Q-72 50 -26 86Q28 54 100 48L85 132L-29 154L-106 130Z" fill="#ffb748"/>
+<path d="M-114 54L-113 46Q-64 44 -26 81Q20 47 93 40L93 50Q17 61 -26 94Q-71 59 -114 54Z" fill="#fff6d8" stroke-width="3"/>
+<path d="M-26 94L-26 151M-36 93L-36 151" stroke-width="2.5"/>
+<path d="M-105 74L-58 91M-102 84L-70 96" stroke="#d07535" stroke-width="3"/>
+<path d="M-107 78C-133 71 -126 112 -111 112Q-92 115 -89 101Q-83 83 -107 78Z" fill="#fff"/>
+<path d="M90 69C61 74 64 105 85 105Q112 105 107 81Q104 66 90 69Z" fill="#fff"/>
+</g></g></svg>
+</div>
+<section>
+<h1>Prêt à réviser ?</h1>
+<p>Entre ton code Déclic pour retrouver tes cours, tes exercices et les annales du bac.</p>
+<form id="ouvrir" autocomplete="off">
+<label for="cle">Code d’accès</label>
+<input id="cle" type="password" placeholder="Colle ton code ici" maxlength="96" required autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" aria-describedby="alerte">
+<button type="submit" disabled>Ouvrir Déclic <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<p id="alerte" role="status" aria-live="polite"></p>
+</form>
+<small>Ta progression reste dans ce navigateur. Pour verrouiller Déclic, recharge la page.</small>
+<noscript>Active JavaScript dans ton navigateur pour déverrouiller tes cours.</noscript>
+</section>
+</main>
+<script>
+(()=>{
+'use strict';
+const form=document.getElementById('ouvrir'),field=document.getElementById('cle'),message=document.getElementById('alerte'),button=form.querySelector('button');
+if(!window.crypto?.subtle||!window.DecompressionStream){message.textContent='Utilise un navigateur à jour et l’adresse HTTPS de Déclic.';return}
+function show(text){message.textContent=text;button.disabled=false;field.readOnly=false}
+button.disabled=false;
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(button.disabled)return;
+ const code=field.value.replace(/\s+/g,'');
+ if(!/^[A-Za-z0-9_-]{22}$/.test(code)){show('Copie les 22 caractères de ton code Déclic.');return}
+ button.disabled=true;field.readOnly=true;message.textContent='Ouverture des cours…';
+ let bytes;
+ try{
+  const r=await fetch('./cours.bin',{cache:'no-store',credentials:'omit',mode:'same-origin'});
+  if(!r.ok)throw Error('http');
+  bytes=new Uint8Array(await r.arrayBuffer());
+  if(bytes.length!==945438)throw Error('size');
+ }catch{show('Chargement impossible. Vérifie ta connexion puis recharge la page.');return}
+ let source;
+ try{
+  const raw=Uint8Array.from(atob(code.replace(/-/g,'+').replace(/_/g,'/')+'=='),c=>c.charCodeAt(0));
+  if(btoa(String.fromCharCode(...raw)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/g,'')!==code)throw Error('format');
+  const key=await crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},false,['decrypt']);
+  raw.fill(0);
+  const zip=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12)},key,bytes.slice(12));
+  source=await new Response(new Blob([zip]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  if(!source.startsWith('<!doctype html>'))throw Error('page');
+ }catch{show('Code incorrect. Vérifie que tu utilises le code de Déclic.');field.select();return}
+ field.value='';
+ document.open();document.write(source);document.close();
+});
+})();
+</script>
+</body></html>
